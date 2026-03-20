@@ -1,0 +1,27 @@
+.label{
+    display: block;
+    text-align: center;
+    font-size: 200px;
+    font-style: italic;
+    
+}
+#div{
+    /* display: block; */
+    text-align: center;
+    /* border-radius: 20px; */
+
+}
+.bu{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgb(0, 255, 255);
+    color: rgb(213, 16, 85);
+    transition: background-color 0.99s;
+    cursor:pointer ;
+
+
+
+}
+.bu:hover{
+    background-color: rgb(255, 0, 102);
+}
